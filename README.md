@@ -46,3 +46,10 @@ The app creates an `MPC_Exports` folder by default. It contains one ZIP per
 source track. Extract a track ZIP; it contains method folders and `32-pad` and
 `64-pad` kit folders. Open/import the `.xpm` program in MPC 3 and keep its
 adjacent `Samples` folder in place so the program can locate the WAV files.
+
+## Support ECHOSCAPE
+
+If you enjoy this, you can support ECHOSCAPE and find more music and plugins here:
+
+- **Bandcamp:** [thumper1.bandcamp.com](https://thumper1.bandcamp.com/)
+- **Ko-fi:** [ko-fi.com/jamiestarrmusic](https://ko-fi.com/jamiestarrmusic)
